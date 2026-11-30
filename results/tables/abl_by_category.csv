@@ -1,0 +1,45 @@
+﻿model,variant,category,n_test,delta_mrr_head,delta_mrr_tail
+RotatE,chỉ corrupt tail,1-1,25149,0.0012,-0.0007
+RotatE,chỉ corrupt tail,1-N,8587,-0.0001,0.0002
+RotatE,chỉ corrupt tail,N-1,502156,0.0002,0.0096
+RotatE,chỉ corrupt tail,N-N,62651,-0.0023,0.0051
+RotatE,bỏ self-adversarial (adv=0),1-1,25149,-0.003,-0.0031
+RotatE,bỏ self-adversarial (adv=0),1-N,8587,-0.0074,-0.0023
+RotatE,bỏ self-adversarial (adv=0),N-1,502156,0.0,-0.0263
+RotatE,bỏ self-adversarial (adv=0),N-N,62651,-0.0021,-0.0102
+RotatE,mô-đun r tự do (bỏ ràng buộc = 1),1-1,25149,-0.0385,-0.0021
+RotatE,mô-đun r tự do (bỏ ràng buộc = 1),1-N,8587,-0.0561,0.0051
+RotatE,mô-đun r tự do (bỏ ràng buộc = 1),N-1,502156,-0.0041,0.073
+RotatE,mô-đun r tự do (bỏ ràng buộc = 1),N-N,62651,-0.0199,0.0183
+RotatE,margin loss (thay logsigmoid),1-1,25149,-0.0161,-0.0108
+RotatE,margin loss (thay logsigmoid),1-N,8587,-0.026,-0.0071
+RotatE,margin loss (thay logsigmoid),N-1,502156,-0.0022,-0.189
+RotatE,margin loss (thay logsigmoid),N-N,62651,-0.0067,-0.056
+RotatE,bỏ subsampling weight,1-1,25149,0.0002,0.0
+RotatE,bỏ subsampling weight,1-N,8587,-0.0053,-0.0028
+RotatE,bỏ subsampling weight,N-1,502156,0.002,0.0337
+RotatE,bỏ subsampling weight,N-N,62651,-0.0007,-0.0055
+PairRE,chỉ corrupt tail,1-1,25149,-0.0956,0.0047
+PairRE,chỉ corrupt tail,1-N,8587,-0.1316,-0.0298
+PairRE,chỉ corrupt tail,N-1,502156,-0.047,0.0345
+PairRE,chỉ corrupt tail,N-N,62651,-0.1379,0.0054
+PairRE,bỏ self-adversarial (adv=0),1-1,25149,0.0022,0.0022
+PairRE,bỏ self-adversarial (adv=0),1-N,8587,-0.0013,-0.0067
+PairRE,bỏ self-adversarial (adv=0),N-1,502156,0.001,-0.009
+PairRE,bỏ self-adversarial (adv=0),N-N,62651,-0.0081,-0.0028
+PairRE,margin loss (thay logsigmoid),1-1,25149,-0.0418,-0.0274
+PairRE,margin loss (thay logsigmoid),1-N,8587,-0.0439,-0.0508
+PairRE,margin loss (thay logsigmoid),N-1,502156,-0.0012,0.011
+PairRE,margin loss (thay logsigmoid),N-N,62651,-0.0927,-0.0549
+PairRE,"bỏ chuẩn hoá h,t",1-1,25149,-0.075,-0.0745
+PairRE,"bỏ chuẩn hoá h,t",1-N,8587,-0.0771,-0.0791
+PairRE,"bỏ chuẩn hoá h,t",N-1,502156,-0.0208,-0.0141
+PairRE,"bỏ chuẩn hoá h,t",N-N,62651,-0.0418,-0.0316
+PairRE,bỏ subsampling weight,1-1,25149,0.0254,0.0297
+PairRE,bỏ subsampling weight,1-N,8587,0.0104,0.0148
+PairRE,bỏ subsampling weight,N-1,502156,0.0609,0.0166
+PairRE,bỏ subsampling weight,N-N,62651,0.05,0.0368
+PairRE,r_H = r_T (một vector),1-1,25149,0.0619,0.0752
+PairRE,r_H = r_T (một vector),1-N,8587,0.0411,0.0671
+PairRE,r_H = r_T (một vector),N-1,502156,0.0031,-0.2181
+PairRE,r_H = r_T (một vector),N-N,62651,0.0181,-0.1183

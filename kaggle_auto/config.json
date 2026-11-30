@@ -1,0 +1,18 @@
+{
+  "username": "duykhumsuy",
+  "kernel_id": "duykhumsuy/kge-train-auto",
+  "data_dataset": "leminhphuong17a3/ogbl-wikikg2",
+  "code_dataset": "duykhumsuy/kge-code",
+  "results_dataset": "duykhumsuy/kge-results",
+  "LR": {
+    "TransE": 0.002,
+    "DistMult": 0.004,
+    "ComplEx": 0.004,
+    "RotatE": 0.0002,
+    "PairRE": 0.004
+  },
+  "MAIN_STEPS": 100000,
+  "SHORT_STEPS": 50000,
+  "BUDGET_HOURS": 11.0,
+  "KEEP_MAIN_BEST": false
+}

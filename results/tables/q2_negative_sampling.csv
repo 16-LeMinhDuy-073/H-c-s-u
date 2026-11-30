@@ -1,0 +1,19 @@
+﻿model,variant,k,neg_side,neg_source,adv_temp,shared,test_mrr,mrr_head,mrr_tail,hits10,train_hours,stop_reason
+RotatE,"Bernoulli, adv=0",128,bernoulli,uniform,0.0,0,0.2753,0.0214,0.5292,0.38,0.224,early_stopping
+RotatE,shared negatives,128,uniform,uniform,1.0,1,0.2902,0.0192,0.5613,0.363,0.156,early_stopping
+RotatE,type-constrained,128,uniform,type,1.0,0,0.2663,0.0195,0.5132,0.3754,0.218,early_stopping
+RotatE,"uniform, adv=0",128,uniform,uniform,0.0,0,0.2668,0.0215,0.5121,0.3763,0.227,early_stopping
+RotatE,"uniform, adv=0.5",128,uniform,uniform,0.5,0,0.2731,0.022,0.5243,0.3875,0.23,max_steps
+RotatE,"uniform, adv=1",16,uniform,uniform,1.0,0,0.2856,0.0212,0.55,0.3806,0.089,max_steps
+RotatE,"uniform, adv=1",64,uniform,uniform,1.0,0,0.2814,0.0217,0.5411,0.3826,0.131,max_steps
+RotatE,"uniform, adv=1",128,uniform,uniform,1.0,0,0.2786,0.0219,0.5353,0.3846,0.229,max_steps
+RotatE,"uniform, adv=1",256,uniform,uniform,1.0,0,0.2754,0.0221,0.5286,0.3864,0.418,max_steps
+TransE,"Bernoulli, adv=0",128,bernoulli,uniform,0.0,0,0.3279,0.0221,0.6336,0.4091,0.163,max_steps
+TransE,shared negatives,128,uniform,uniform,1.0,1,0.3456,0.0285,0.6626,0.4193,0.094,max_steps
+TransE,type-constrained,128,uniform,type,1.0,0,0.0535,0.0213,0.0858,0.1135,0.161,max_steps
+TransE,"uniform, adv=0",128,uniform,uniform,0.0,0,0.1863,0.0251,0.3475,0.3313,0.163,max_steps
+TransE,"uniform, adv=0.5",128,uniform,uniform,0.5,0,0.3051,0.0429,0.5672,0.4084,0.169,max_steps
+TransE,"uniform, adv=1",16,uniform,uniform,1.0,0,0.3217,0.0399,0.6035,0.4279,0.072,max_steps
+TransE,"uniform, adv=1",64,uniform,uniform,1.0,0,0.3344,0.0418,0.6271,0.4235,0.117,max_steps
+TransE,"uniform, adv=1",128,uniform,uniform,1.0,0,0.3429,0.0426,0.6431,0.4232,0.169,max_steps
+TransE,"uniform, adv=1",256,uniform,uniform,1.0,0,0.3514,0.0456,0.6573,0.4248,0.298,max_steps

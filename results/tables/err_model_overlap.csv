@@ -1,0 +1,21 @@
+﻿side,group,count,fraction_of_sample
+tail,tất cả mô hình đều trượt,1097,0.0548
+tail,không mô hình nào trượt,12828,0.6414
+tail,chỉ TransE trượt,372,0.0186
+tail,chỉ DistMult trượt,4003,0.2002
+tail,chỉ PairRE trượt,338,0.0169
+tail,"tất cả trượt, quan hệ 1-1",264,0.3024
+tail,"tất cả trượt, quan hệ 1-N",101,0.3424
+tail,"tất cả trượt, quan hệ N-1",469,0.028
+tail,"tất cả trượt, quan hệ N-N",263,0.126
+tail,"tất cả trượt, đáp án bậc <= 5",253,0.3123
+head,tất cả mô hình đều trượt,9580,0.479
+head,không mô hình nào trượt,2254,0.1127
+head,chỉ TransE trượt,1318,0.0659
+head,chỉ DistMult trượt,319,0.016
+head,chỉ PairRE trượt,1113,0.0556
+head,"tất cả trượt, quan hệ 1-1",276,0.3162
+head,"tất cả trượt, quan hệ 1-N",97,0.3288
+head,"tất cả trượt, quan hệ N-1",8626,0.5151
+head,"tất cả trượt, quan hệ N-N",581,0.2784
+head,"tất cả trượt, đáp án bậc <= 5",2581,0.6359

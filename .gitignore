@@ -1,0 +1,16 @@
+# Dữ liệu và checkpoint (quá lớn, không đưa lên GitHub)
+data/
+*.pt
+*.pth
+results/runs/
+kaggle_auto/outputs/
+kaggle_auto/_code_upload/
+kaggle_auto/_kernel_push/
+kaggle_auto/_results_upload/
+# Môi trường và file tạm
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Tuyệt đối không đưa khóa API lên
+kaggle.json
